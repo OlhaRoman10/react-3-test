@@ -3,7 +3,7 @@ import ReactDOM from "react-dom/client";
 import App from "./components/App";
 
 import "modern-normalize";
-import "./global.css";
+import "./index.css";
 // import Icon from "./components/Icon";
 
 

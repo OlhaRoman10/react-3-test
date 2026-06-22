@@ -7,6 +7,9 @@ import type { Article } from "../types/article";
 import { Watch } from "react-loader-spinner";
 // 1. Імпортуємо HTTP-функцію
 import { fetchArticles } from "../services/articleService";
+import Form from "./Form";
+import FormSelect from "./formSelect";
+import OrderForm from "./formSelect";
 
 
 
@@ -54,6 +57,12 @@ wrapperClass=""
       {/* 6. Використовуємо стан isError щоб показати помилку */}
       {isError && <p>Whoops, something went wrong! Please try again!</p>}
       {articles.length > 0 && <ArticleList items={articles} />}
+      <Form />
+      <FormSelect />
+      <OrderForm />
     </>
+   
+    
+
   );
 }
